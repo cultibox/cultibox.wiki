@@ -83,7 +83,7 @@ Password: raspberry
 
 ```
 cat << EOF > /etc/apt/sources.list.d/cultibox.list
-deb http://bulck.fr/bulcky/repository/armhf/ binary/
+deb http://greenbox-botanic.com/cultibox/repository/armhf/ binary
 EOF
 ```
 
